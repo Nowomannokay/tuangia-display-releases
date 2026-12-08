@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Tuangia Display</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Wed, 09 Dec 2026 00:18:15 +0700</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>Tiếng Việt. Tải TuangiaDisplay-macOS-arm64.zip trong Assets, giải nén và kéo app vào Applications. Mở biểu tượng hai màn hình trên thanh menu. Bản thử cho Apple silicon có chỉnh sáng/ấm, điều khiển đèn nền qua DDC/CI, preset, cứu cửa sổ và Tips offline. Bản ký ad hoc chưa được notarize. macOS có thể chặn mở. Chọn Ban ngày hoặc Buổi tối để lưu hai cấu hình độc lập. Bản này kiểm tra và tải cập nhật từ kênh preview có chữ ký.</p><p>English. Download the arm64 ZIP from Assets, unzip it and move the app into Applications. Open the two-display icon in the menu bar. This Apple silicon preview includes dimming, warm tint, DDC/CI backlight control, desk presets, window recovery and offline tips. The build is ad hoc signed and has not been notarized. macOS may block it. Save independent daytime and evening presets. Automatic updates use the signed preview feed.</p><p>简体中文。 在 Assets 中下载 arm64 ZIP，解压后将应用移至“应用程序”，再点击菜单栏中的双显示器图标。此 Apple 芯片预览版支持调节亮度和暖色、DDC/CI 背光控制、桌面预设、找回窗口和离线指南。本版本采用临时签名，未经 Apple 公证，macOS 可能阻止打开。可分别保存白天和夜间预设，并通过已签名的预览频道自动更新。</p><p>Français. Téléchargez le ZIP arm64 dans Assets, décompressez-le et placez l’application dans Applications. Ouvrez l’icône à deux écrans dans la barre des menus. Cette préversion pour puce Apple comprend luminosité, teinte chaude, rétroéclairage DDC/CI, configurations enregistrées, récupération de fenêtre et guide hors ligne. La signature est ad hoc, sans notarisation Apple. macOS peut bloquer l’ouverture. Enregistrez séparément les configurations de jour et du soir. Les mises à jour automatiques utilisent le flux signé de préversion.</p><p>Русский. Скачайте ZIP для arm64 из раздела Assets, распакуйте и перенесите приложение в папку «Программы». Откройте значок с двумя мониторами в строке меню. В этой версии для Apple silicon доступны яркость, тёплый оттенок, подсветка DDC/CI, настройки стола, возврат окон и автономные подсказки. У сборки локальная подпись без нотариального заверения Apple. macOS может запретить запуск. Дневной и вечерний профили сохраняются отдельно. Автообновления используют подписанный канал предварительных версий.
+</p>]]></description>
+            <enclosure url="https://github.com/Nowomannokay/tuangia-display-releases/releases/download/v0.1.0-preview.2/TuangiaDisplay-macOS-arm64.zip" length="1242941" type="application/octet-stream" sparkle:edSignature="Jd18xLcOlSk/uWczIxWNhutcfiNKHKpDYgZpbhEqFTYSO70b+9x83dfgYz0jBaSSboIaEMll4jRFY7YRAUSBBA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 4yyG8V9F6kTZha+NjDONj7kqJWH8bG5v86jFoRbcZI2w6JP3VTBiIfTQ7+siuwMOyu5GovHHLQe/5e2H2NzoBw==
+length: 4094
+-->
