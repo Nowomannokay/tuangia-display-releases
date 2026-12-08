@@ -1,8 +1,8 @@
-# Tuangia Display
+# Monitor Link
 
-[Tải app cho Mac dùng chip Apple · Download for Apple silicon](https://github.com/Nowomannokay/tuangia-display-releases/releases/download/v0.1.0-preview.2/TuangiaDisplay-macOS-arm64.zip) · [Các phiên bản và SHA-256](https://github.com/Nowomannokay/tuangia-display-releases/releases)
+**Miễn phí cho mọi người · Free for everyone**
 
-Tải file ZIP trong **Assets**, giải nén và kéo **Tuangia Display** vào **Applications**. Sau khi mở, bấm biểu tượng hai màn hình trên thanh menu. Bản này dành cho Mac Apple silicon, yêu cầu tối thiểu macOS 14. Bản preview ký ad hoc, chưa được Apple notarize, nên Gatekeeper có thể chặn khi mở. Không cần tài khoản để tải.
+[Tải Monitor Link cho Mac dùng chip Apple](https://github.com/Nowomannokay/tuangia-display-releases/releases/tag/v0.2.0-preview.3) · [Các phiên bản và SHA-256](https://github.com/Nowomannokay/tuangia-display-releases/releases)
 
 ## Dùng lần đầu
 
@@ -10,16 +10,16 @@ Tải file ZIP trong **Assets**, giải nén và kéo **Tuangia Display** vào *
 2. Muốn đổi đèn nền thật, bấm **Đọc từ màn**, chỉnh mức rồi bấm **Áp mức đèn nền**. Nếu màn không trả lời, kiểm tra DDC/CI trong menu vật lý và thử cắm trực tiếp.
 3. Chọn **Ban ngày** hoặc **Buổi tối**, chỉnh từng màn rồi lưu cấu hình cả bàn. Lần sau chọn cấu hình rồi áp lại. Mức đèn nền vật lý được điều khiển riêng.
 4. Khi cửa sổ bị lạc, chọn màn đích, mở **Cứu cửa sổ**, cho phép Trợ năng và chọn cửa sổ cần đưa về. Có thể để sau và vẫn dùng các tính năng chỉnh màn.
-5. Mở **Hướng dẫn** trong app để xem Tips offline. Bản công khai dùng feed preview có chữ ký EdDSA. **Kiểm tra cập nhật** kiểm tra ngay. Phiên bản tiếp theo cần có build cao hơn để nhận cập nhật.
+5. Mở **Hướng dẫn** trong app để xem Tips offline. Monitor Link dùng kênh preview có chữ ký. **Kiểm tra cập nhật** kiểm tra ngay. Phiên bản tiếp theo cần có build cao hơn để nhận cập nhật.
 
 ## Install · 安装 · Installation · Установка
 
-**Tiếng Việt.** Tải **TuangiaDisplay-macOS-arm64.zip** trong Assets, giải nén và kéo app vào Applications. Mở biểu tượng hai màn hình trên thanh menu. Bản thử cho Apple silicon có chỉnh sáng/ấm, điều khiển đèn nền qua DDC/CI, preset, cứu cửa sổ và Tips offline. Bản ký ad hoc chưa được notarize. macOS có thể chặn mở. Chọn Ban ngày hoặc Buổi tối để lưu hai cấu hình độc lập. Bản này kiểm tra và tải cập nhật từ kênh preview có chữ ký.
+**Tiếng Việt.** Monitor Link miễn phí cho mọi người. Bản này đổi tên từ Tuangia Display và dùng lại cấu hình cũ. Có thử độ phân giải và Hz trong 15 giây, so chẩn đoán màn trước/sau khi đổi kết nối, tương phản và âm lượng DDC/CI, xem một cửa sổ trong PiP và phục hồi vị trí cửa sổ trong phiên. Tải ZIP trong Assets, giải nén và kéo Monitor Link.app vào Applications. Nếu đang dùng bản cũ ký ad hoc, thoát bản cũ rồi cài Monitor Link thủ công một lần. Bản này dành cho Apple silicon, macOS 14 trở lên. Chứng chỉ Developer ID đã ký gói. Apple chưa notarize bản thử này, nên macOS có thể chặn khi mở.
 
-**English.** Download the arm64 ZIP from Assets, unzip it and move the app into Applications. Open the two-display icon in the menu bar. This Apple silicon preview includes dimming, warm tint, DDC/CI backlight control, desk presets, window recovery and offline tips. The build is ad hoc signed and has not been notarized. macOS may block it. Save independent daytime and evening presets. Automatic updates use the signed preview feed.
+**English.** Monitor Link is free for everyone. This release renames Tuangia Display and retains existing presets. It adds 15-second display mode trials, connection diagnostics, DDC/CI contrast and volume, single-window PiP and session-only window position restore. Download the ZIP from Assets, extract it and place Monitor Link.app in Applications. If you have the earlier ad hoc-signed preview, quit it and install Monitor Link manually once. Requires Apple silicon and macOS 14 or later. Signed with Developer ID. This preview has not been notarized by Apple, so macOS may block it.
 
-**简体中文。** 在 Assets 中下载 arm64 ZIP，解压后将应用移至“应用程序”，再点击菜单栏中的双显示器图标。此 Apple 芯片预览版支持调节亮度和暖色、DDC/CI 背光控制、桌面预设、找回窗口和离线指南。本版本采用临时签名，未经 Apple 公证，macOS 可能阻止打开。可分别保存白天和夜间预设，并通过已签名的预览频道自动更新。
+**简体中文。** Monitor Link 免费向所有用户开放，由 Tuangia Display 更名，保留原预设。新增 15 秒显示模式试用、连接对比诊断、DDC/CI 对比度与音量、单窗口画中画和本次会话窗口位置恢复。请在 Assets 下载 ZIP，解压后将 Monitor Link.app 移入“应用程序”。旧预览版使用临时签名，请退出后手动安装一次。需要 Apple 芯片和 macOS 14 或以上。 已使用 Developer ID 签名；本预览版未经 Apple 公证，macOS 可能阻止打开。
 
-**Français.** Téléchargez le ZIP arm64 dans Assets, décompressez-le et placez l’application dans Applications. Ouvrez l’icône à deux écrans dans la barre des menus. Cette préversion pour puce Apple comprend luminosité, teinte chaude, rétroéclairage DDC/CI, configurations enregistrées, récupération de fenêtre et guide hors ligne. La signature est ad hoc, sans notarisation Apple. macOS peut bloquer l’ouverture. Enregistrez séparément les configurations de jour et du soir. Les mises à jour automatiques utilisent le flux signé de préversion.
+**Français.** Monitor Link est gratuit pour tous et conserve les réglages de Tuangia Display. La version ajoute un essai de mode de 15 secondes, le diagnostic de connexion, le contraste et le volume DDC/CI, l’image dans l’image et la restauration de position dans la session. Téléchargez le ZIP dans Assets et placez Monitor Link.app dans Applications. Si vous utilisiez l’ancienne préversion signée ad hoc, quittez-la et installez Monitor Link manuellement une fois. Nécessite une puce Apple et macOS 14 ou ultérieur. Signée avec Developer ID, cette préversion n’a pas été notariée par Apple. macOS peut empêcher son ouverture.
 
-**Русский.** Скачайте ZIP для arm64 из раздела Assets, распакуйте и перенесите приложение в папку «Программы». Откройте значок с двумя мониторами в строке меню. В этой версии для Apple silicon доступны яркость, тёплый оттенок, подсветка DDC/CI, настройки стола, возврат окон и автономные подсказки. У сборки локальная подпись без нотариального заверения Apple. macOS может запретить запуск. Дневной и вечерний профили сохраняются отдельно. Автообновления используют подписанный канал предварительных версий.
+**Русский.** Monitor Link бесплатен для всех и сохраняет настройки Tuangia Display. Добавлены 15-секундная проверка режима, диагностика подключения, контрастность и громкость по DDC/CI, просмотр одного окна и восстановление положения окон в текущем сеансе. Скачайте ZIP из раздела Assets и переместите Monitor Link.app в «Программы». Закройте предыдущую сборку с локальной подписью и один раз установите Monitor Link вручную. Требуется Apple silicon и macOS 14 или новее. Сборка подписана Developer ID. Apple ещё не заверила эту версию, поэтому macOS может заблокировать запуск.
