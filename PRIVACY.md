@@ -1,6 +1,6 @@
 # Monitor Link Privacy Policy
 
-This policy applies to Monitor Link from BAO MINH CONFECTIONERY JOINT STOCK COMPANY.
+This policy applies to Monitor Link, owned by Hà Đình Tuấn.
 
 - **Data collection.** Monitor Link does not require an account and does not collect or send personal data, analytics, display information, or screen content to the developer or advertisers.
 - **Display preview.** If you use a preview feature, macOS lets you choose the content to share. Monitor Link processes the selected content on your Mac to display the live preview. It does not record or upload the preview. Close the preview to stop it. You can manage screen recording access in macOS System Settings.
@@ -10,7 +10,7 @@ This policy applies to Monitor Link from BAO MINH CONFECTIONERY JOINT STOCK COMP
 
 ## Chính sách quyền riêng tư
 
-Chính sách áp dụng cho Monitor Link do CÔNG TY CỔ PHẦN BÁNH MỨT KẸO BẢO MINH phát hành.
+Chính sách này áp dụng cho Monitor Link, sản phẩm thuộc sở hữu của Hà Đình Tuấn.
 
 - **Dữ liệu thu thập.** Monitor Link không yêu cầu tài khoản và không thu thập hoặc gửi dữ liệu cá nhân, dữ liệu phân tích, thông tin màn hình hay nội dung hiển thị cho nhà phát triển hoặc bên quảng cáo.
 - **Xem trước.** macOS cho anh chị chọn nội dung cần chia sẻ. Ứng dụng xử lý nội dung được chọn trên Mac để hiển thị trực tiếp. Ứng dụng không ghi lại hay tải nội dung lên mạng. Đóng cửa sổ xem trước để dừng. Có thể quản lý quyền ghi màn hình trong Cài đặt hệ thống của macOS.
