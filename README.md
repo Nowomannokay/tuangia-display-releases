@@ -2,24 +2,26 @@
 
 **Miễn phí cho mọi người · Free for everyone**
 
-[Tải Monitor Link cho Mac dùng chip Apple](https://github.com/Nowomannokay/tuangia-display-releases/releases/tag/v0.2.0-preview.3) · [Các phiên bản và SHA-256](https://github.com/Nowomannokay/tuangia-display-releases/releases)
+[Tải Monitor Link 0.4.2 cho Mac dùng chip Apple](https://github.com/Nowomannokay/tuangia-display-releases/releases/download/v0.4.2-preview.7/MonitorLink-macOS-arm64.zip) · [Ghi chú bản phát hành và SHA-256](https://github.com/Nowomannokay/tuangia-display-releases/releases/tag/v0.4.2-preview.7)
 
 ## Dùng lần đầu
 
-1. Chọn ngôn ngữ rồi chọn màn muốn chỉnh. Giảm **Độ sáng phần mềm** hoặc tăng **Sắc ấm** từng nấc. **Trả về màu gốc** chỉ gỡ lớp phủ trên màn đang chọn.
-2. Muốn đổi đèn nền thật, bấm **Đọc từ màn**, chỉnh mức rồi bấm **Áp mức đèn nền**. Nếu màn không trả lời, kiểm tra DDC/CI trong menu vật lý và thử cắm trực tiếp.
-3. Chọn **Ban ngày** hoặc **Buổi tối**, chỉnh từng màn rồi lưu cấu hình cả bàn. Lần sau chọn cấu hình rồi áp lại. Mức đèn nền vật lý được điều khiển riêng.
-4. Khi cửa sổ bị lạc, chọn màn đích, mở **Cứu cửa sổ**, cho phép Trợ năng và chọn cửa sổ cần đưa về. Có thể để sau và vẫn dùng các tính năng chỉnh màn.
-5. Mở **Hướng dẫn** trong app để xem Tips offline. Monitor Link dùng kênh preview có chữ ký. **Kiểm tra cập nhật** kiểm tra ngay. Phiên bản tiếp theo cần có build cao hơn để nhận cập nhật.
+1. Mở biểu tượng **Monitor Link** trên thanh menu rồi chọn màn cần chỉnh. Kéo thanh **Độ sáng phần mềm** để xem thay đổi ngay.
+2. Chọn màn làm mẫu và bấm **Đồng bộ**, sau đó chọn từng màn để tinh chỉnh. Đèn nền phần cứng phụ thuộc vào màn và đường kết nối DDC/CI.
+3. Lưu cấu hình **Ban ngày** và **Buổi tối**. Bấm nút tương ứng để áp lại cả bàn.
+4. Kéo thanh **Độ phân giải**, bấm **✓** để thử và bấm lại trong 10 giây để giữ. Hết giờ, app tự khôi phục mức trước.
+5. Mở **Cài đặt → Hướng dẫn** để xem Tips bằng tiếng Việt, Anh, Trung giản thể, Pháp hoặc Nga. Dùng **Kiểm tra cập nhật** để nhận bản mới qua kênh cập nhật có chữ ký.
 
-## Install · 安装 · Installation · Установка
+## Cài đặt · Install · 安装 · Installation · Установка
 
-**Tiếng Việt.** Monitor Link miễn phí cho mọi người. Bản này đổi tên từ Tuangia Display và dùng lại cấu hình cũ. Có thử độ phân giải và Hz trong 15 giây, so chẩn đoán màn trước/sau khi đổi kết nối, tương phản và âm lượng DDC/CI, xem một cửa sổ trong PiP và phục hồi vị trí cửa sổ trong phiên. Tải ZIP trong Assets, giải nén và kéo Monitor Link.app vào Applications. Nếu đang dùng bản cũ ký ad hoc, thoát bản cũ rồi cài Monitor Link thủ công một lần. Bản này dành cho Apple silicon, macOS 14 trở lên. Chứng chỉ Developer ID đã ký gói. Apple chưa notarize bản thử này, nên macOS có thể chặn khi mở.
+**Tiếng Việt.** Bản 0.4.2 Preview 7 dành cho Mac dùng chip Apple chạy macOS 14 trở lên. Tải ZIP, giải nén, kéo Monitor Link.app vào Applications rồi mở từ đó. Gói được ký Developer ID và đã qua notarization của Apple. Nếu đang dùng bản thử cũ ký tạm, thoát bản đó rồi cài bản mới thủ công một lần.
 
-**English.** Monitor Link is free for everyone. This release renames Tuangia Display and retains existing presets. It adds 15-second display mode trials, connection diagnostics, DDC/CI contrast and volume, single-window PiP and session-only window position restore. Download the ZIP from Assets, extract it and place Monitor Link.app in Applications. If you have the earlier ad hoc-signed preview, quit it and install Monitor Link manually once. Requires Apple silicon and macOS 14 or later. Signed with Developer ID. This preview has not been notarized by Apple, so macOS may block it.
+**English.** Monitor Link 0.4.2 Preview 7 is free for Apple silicon Macs running macOS 14 or later. Download and extract the ZIP, move Monitor Link.app to Applications, and open it there. The app is Developer ID signed and notarized by Apple. If you have an older ad hoc-signed preview, quit it and install this version manually once.
 
-**简体中文。** Monitor Link 免费向所有用户开放，由 Tuangia Display 更名，保留原预设。新增 15 秒显示模式试用、连接对比诊断、DDC/CI 对比度与音量、单窗口画中画和本次会话窗口位置恢复。请在 Assets 下载 ZIP，解压后将 Monitor Link.app 移入“应用程序”。旧预览版使用临时签名，请退出后手动安装一次。需要 Apple 芯片和 macOS 14 或以上。 已使用 Developer ID 签名；本预览版未经 Apple 公证，macOS 可能阻止打开。
+**简体中文。** Monitor Link 0.4.2 预览版 7 免费，适用于运行 macOS 14 或更高版本的 Apple 芯片 Mac。下载并解压 ZIP，将 Monitor Link.app 移到“应用程序”后打开。此版本已使用 Developer ID 签名并通过 Apple 公证。若之前使用临时签名的旧版，请先退出旧版，再手动安装一次。
 
-**Français.** Monitor Link est gratuit pour tous et conserve les réglages de Tuangia Display. La version ajoute un essai de mode de 15 secondes, le diagnostic de connexion, le contraste et le volume DDC/CI, l’image dans l’image et la restauration de position dans la session. Téléchargez le ZIP dans Assets et placez Monitor Link.app dans Applications. Si vous utilisiez l’ancienne préversion signée ad hoc, quittez-la et installez Monitor Link manuellement une fois. Nécessite une puce Apple et macOS 14 ou ultérieur. Signée avec Developer ID, cette préversion n’a pas été notariée par Apple. macOS peut empêcher son ouverture.
+**Français.** Monitor Link 0.4.2 Aperçu 7 est gratuit et nécessite un Mac avec puce Apple sous macOS 14 ou ultérieur. Décompressez le ZIP, placez Monitor Link.app dans Applications, puis ouvrez-le. L’app est signée avec Developer ID et notariée par Apple. Fermez une ancienne préversion signée ad hoc avant d’installer cette version manuellement.
 
-**Русский.** Monitor Link бесплатен для всех и сохраняет настройки Tuangia Display. Добавлены 15-секундная проверка режима, диагностика подключения, контрастность и громкость по DDC/CI, просмотр одного окна и восстановление положения окон в текущем сеансе. Скачайте ZIP из раздела Assets и переместите Monitor Link.app в «Программы». Закройте предыдущую сборку с локальной подписью и один раз установите Monitor Link вручную. Требуется Apple silicon и macOS 14 или новее. Сборка подписана Developer ID. Apple ещё не заверила эту версию, поэтому macOS может заблокировать запуск.
+**Русский.** Monitor Link 0.4.2 Preview 7 бесплатен и работает на компьютерах Mac с чипом Apple и macOS 14 или новее. Распакуйте ZIP, перенесите Monitor Link.app в «Программы» и откройте его. Приложение подписано сертификатом Developer ID и заверено Apple. Если у вас установлена старая сборка с локальной подписью, закройте её и установите эту версию вручную.
+
+[Chính sách quyền riêng tư · Privacy policy](PRIVACY.md)
