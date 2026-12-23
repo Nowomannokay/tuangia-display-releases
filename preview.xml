@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Monitor Link</title>
         <item>
-            <title>0.5.0</title>
-            <pubDate>Wed, 23 Dec 2026 17:43:28 +0700</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <title>0.5.1</title>
+            <pubDate>Wed, 23 Dec 2026 18:21:27 +0700</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Nowomannokay/tuangia-display-releases/releases/download/v0.5.0/MonitorLink-macOS-arm64.zip" length="2773750" type="application/octet-stream" sparkle:edSignature="pXCDsXfq6Oq0JFysI2jGzTWd7lZ8/XhnZv14RoZ+1J8+GW1bdpx/bBmhGA5DFusuygQ9dLoWcFZScC4OyvPxCg=="></enclosure>
+            <enclosure url="https://github.com/Nowomannokay/tuangia-display-releases/releases/download/v0.5.1/MonitorLink-macOS-arm64.zip" length="2803933" type="application/octet-stream" sparkle:edSignature="Bjf3hmEhbuo64EBfCR9Lug97KdNOj1B2GAxYxBPgXBxGDbvhmEyojhYTscK7iwZu7UYsSqODFDX3UbtYa1xeBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: N5Q2xjO4tb3HVMQ5UsCsseC2nkPLNO2WvpcQWstHBEIxZwEm95tgtV5nCkTN3K9B+UbK5bNjF75WLSQpWbgGBw==
+edSignature: ObTkvHdeGusEfUtthMfGuLn1pIDJq1R7rnsvHlylyQWph5DPKT/krbBMyMJvbA/eQW5Gbvc7covOu45lOX2lCA==
 length: 1154
 -->
